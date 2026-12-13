@@ -30,8 +30,8 @@ public class CombatTaskTracker {
 
     private boolean currentSendTestRequest;
 
-    private static final Pattern COMBAT_TASK_PATTERN = Pattern.compile(
-            "Congratulations, you've completed an? (?<tier>easy|medium|hard|elite|master|grandmaster) combat task:(?<task>.+?)",
+    static final Pattern COMBAT_TASK_PATTERN = Pattern.compile(
+            "Congratulations, you've completed an? (?<tier>easy|medium|hard|elite|master|grandmaster) combat task: ?(?<task>.+?)(?: \\(\\d+ points?\\))?\\.?",
             Pattern.CASE_INSENSITIVE
     );
 

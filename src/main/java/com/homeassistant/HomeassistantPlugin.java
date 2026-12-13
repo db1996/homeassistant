@@ -80,6 +80,14 @@ public class HomeassistantPlugin extends Plugin
 	@Inject
 	private MiscellaniaTracker miscellaniaTracker;
 	@Inject
+	private QuestListTracker questListTracker;
+	@Inject
+	private DiaryProgressTracker diaryProgressTracker;
+	@Inject
+	private CombatAchievementTracker combatAchievementTracker;
+	@Inject
+	private CollectionLogSyncTracker collectionLogSyncTracker;
+	@Inject
 	private AggressionOverlay aggressionOverlay;
 	@Inject
 	OverlayManager overlayManager;
@@ -116,6 +124,10 @@ public class HomeassistantPlugin extends Plugin
 		eventBus.register(activityTracker);
 		eventBus.register(gemCrabTracker);
 		eventBus.register(miscellaniaTracker);
+		eventBus.register(questListTracker);
+		eventBus.register(diaryProgressTracker);
+		eventBus.register(combatAchievementTracker);
+		eventBus.register(collectionLogSyncTracker);
 	}
 
 	@Override
@@ -137,6 +149,10 @@ public class HomeassistantPlugin extends Plugin
 		eventBus.unregister(gemCrabTracker);
 		eventBus.unregister(miscellaniaTracker);
 		eventBus.unregister(varbitTracker);
+		eventBus.unregister(questListTracker);
+		eventBus.unregister(diaryProgressTracker);
+		eventBus.unregister(combatAchievementTracker);
+		eventBus.unregister(collectionLogSyncTracker);
 
 		overlayManager.remove(aggressionOverlay);
 		log.info("Homeassistant stopped!");

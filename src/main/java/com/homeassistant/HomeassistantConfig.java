@@ -325,6 +325,70 @@ public interface HomeassistantConfig extends Config
 		return 75;
 	}
 
+	@ConfigItem(
+			keyName = "farming_patch_details",
+			name = "Farming crops and locations",
+			description = "With Farming patches on, also sends the crop growing and the state of each patch location",
+			section = entitiesSection,
+			position = 220
+	)
+	default boolean farmingPatchDetails() {
+		return true;
+	}
+
+	@ConfigItem(
+			keyName = "quest_list",
+			name = "Quest list",
+			description = "Sends every quest with its state, and your quest points. On login and when a quest changes",
+			section = entitiesSection,
+			position = 221
+	)
+	default boolean sendQuestList() {
+		return false;
+	}
+
+	@ConfigItem(
+			keyName = "achievement_diaries",
+			name = "Achievement diaries",
+			description = "Sends which achievement diary tiers are complete. On login and when a diary changes",
+			section = entitiesSection,
+			position = 222
+	)
+	default boolean sendAchievementDiaries() {
+		return false;
+	}
+
+	@ConfigItem(
+			keyName = "combat_achievements",
+			name = "Combat achievements",
+			description = "Sends your combat achievement points, progress per tier and completed tasks. On login and when you complete a task",
+			section = entitiesSection,
+			position = 223
+	)
+	default boolean sendCombatAchievements() {
+		return false;
+	}
+
+	@ConfigItem(
+			keyName = "collection_log",
+			name = "Collection log",
+			description = "Sends your collection log when you open it in game. Open the collection log once to sync it",
+			section = entitiesSection,
+			position = 224
+	)
+	default boolean sendCollectionLog() {
+		return false;
+	}
+
+	@ConfigItem(
+			keyName = "collection_log_info",
+			name = "Open the collection log once to sync it",
+			description = "RuneLite can only read your collection log while it is open. Open it in game once to sync it, and again after new items to update them",
+			section = entitiesSection,
+			position = 225
+	)
+	default void collectionLogInfo() {}
+
 	/*
 		Events section
 	 */

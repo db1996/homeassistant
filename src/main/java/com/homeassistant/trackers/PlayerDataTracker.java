@@ -114,6 +114,8 @@ public class PlayerDataTracker {
             Map<String, Object> attributes = new HashMap<>();
             attributes.put("entity_id", entityId);
             attributes.put("current_health", currentHealth);
+            int maxHealth = client.getRealSkillLevel(Skill.HITPOINTS);
+            if (maxHealth > 0) attributes.put("max_health", maxHealth);
             entities.add(attributes);
         }
         if (currentPrayer != previousPrayer && config.playerPrayer())
@@ -122,6 +124,8 @@ public class PlayerDataTracker {
             Map<String, Object> attributes = new HashMap<>();
             attributes.put("entity_id", entityId);
             attributes.put("current_prayer", currentPrayer);
+            int maxPrayer = client.getRealSkillLevel(Skill.PRAYER);
+            if (maxPrayer > 0) attributes.put("max_prayer", maxPrayer);
             entities.add(attributes);
         }
         if (currentSpecialAttack != previousSpecialAttack && config.playerSpecialAttack())
