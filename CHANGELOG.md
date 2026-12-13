@@ -17,7 +17,7 @@ Not released yet: waiting for review in [plugin-hub#20591](https://github.com/ru
 - New **Gem crab HP threshold event**, **HP threshold %** and **Gem crab can mine event** options.
 - New **Miscellania** option, with **Miscellania coffer threshold** and **Miscellania approval threshold**: sends the coffer and approval when you visit the kingdom.
 - Sends the anima patch.
-- Fixes in the inventory tracking.
+- ⚠️ Removed the **Inventory** and **Equipment** options. The Plugin Hub doesn't allow plugins to export this much player information. The integration's inventory and equipment sensors keep their last values.
 
 Farming:
 

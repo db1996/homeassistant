@@ -350,7 +350,7 @@ public class FarmingContractManager
 		}
 		else
 		{
-			configManager.unsetRSProfileConfiguration(TimeTrackingConfig.CONFIG_GROUP, CONFIG_KEY_CONTRACT);
+			// configManager.unsetRSProfileConfiguration call removed: this plugin never changes RuneLite's Time Tracking config.
 		}
 	}
 }

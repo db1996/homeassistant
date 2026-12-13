@@ -94,7 +94,7 @@ public class PaymentTracker
 	{
 		if (!state)
 		{
-			configManager.unsetRSProfileConfiguration(TimeTrackingConfig.CONFIG_GROUP, configKey(fp));
+			// configManager.unsetRSProfileConfiguration call removed: this plugin never changes RuneLite's Time Tracking config.
 		}
 		else
 		{

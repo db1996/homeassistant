@@ -72,8 +72,6 @@ public class HomeassistantPlugin extends Plugin
 	@Inject
 	private QuestTracker questTracker;
 	@Inject
-	private InventoryTracker inventoryTracker;
-	@Inject
 	private ActivityTracker activityTracker;
 	@Inject
 	private GemCrabTracker gemCrabTracker;
@@ -120,7 +118,6 @@ public class HomeassistantPlugin extends Plugin
 		eventBus.register(varbitTracker);
 		eventBus.register(slayerTracker);
 		eventBus.register(questTracker);
-		eventBus.register(inventoryTracker);
 		eventBus.register(activityTracker);
 		eventBus.register(gemCrabTracker);
 		eventBus.register(miscellaniaTracker);
@@ -144,7 +141,6 @@ public class HomeassistantPlugin extends Plugin
 		eventBus.unregister(idleTracker);
 		eventBus.unregister(slayerTracker);
 		eventBus.unregister(questTracker);
-		eventBus.unregister(inventoryTracker);
 		eventBus.unregister(activityTracker);
 		eventBus.unregister(gemCrabTracker);
 		eventBus.unregister(miscellaniaTracker);

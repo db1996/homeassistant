@@ -257,28 +257,6 @@ public interface HomeassistantConfig extends Config
 	}
 
 	@ConfigItem(
-			keyName = "inventory",
-			name = "Inventory",
-			description = "Sends the items in your inventory and how many slots are free",
-			section = entitiesSection,
-			position = 214
-	)
-	default boolean sendInventory() {
-		return false;
-	}
-
-	@ConfigItem(
-			keyName = "equipment",
-			name = "Equipment",
-			description = "Sends the items you are wearing, per equipment slot",
-			section = entitiesSection,
-			position = 215
-	)
-	default boolean sendEquipment() {
-		return false;
-	}
-
-	@ConfigItem(
 			keyName = "activity",
 			name = "Activity",
 			description = "Sends which skill you are working on, read from your animation (mining, fishing, woodcutting, ...)",
