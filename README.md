@@ -2,6 +2,8 @@
 
 [https://db1996.github.io/homeassistant_runelite_docs/](https://db1996.github.io/homeassistant_runelite_docs/)
 
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+
 
 ## Install RuneLite plugin
 
